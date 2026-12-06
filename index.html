@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ÉLORA PERFUMES — Where Every Scent Tells a Story</title>
+  <meta name="description" content="ÉLORA PERFUMES — Luxury fine fragrances crafted to celebrate individuality, elegance, and unforgettable moments. Discover your signature scent.">
+
+  <!-- Luxury Editorial Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+  <!-- Subtle Top Announcement Strip -->
+  <div class="announcement-bar" role="region" aria-label="Promotional announcement">
+    Complimentary Velvet Gift Coffret on Every Order &nbsp;•&nbsp; First Purchase Offer: Use <strong>ELORA15</strong> for 15% Off
+  </div>
+
+  <!-- Sticky Luxury Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar">
+      <!-- Brand Logo -->
+      <a href="#home" class="brand-logo" aria-label="ÉLORA PERFUMES Home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M20 7L24.5 14.5H15.5L20 7Z" stroke="currentColor" stroke-width="1.2"/>
+          <rect x="13" y="15" width="14" height="17" rx="3" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M16.5 23.5H23.5" stroke="currentColor" stroke-width="1.2"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">ÉLORA</span>
+          <span class="brand-sub">Perfumes</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="desktopNavLinks">
+          <li><a href="#home" class="nav-link is-active" data-nav="home">Home</a></li>
+          <li><a href="#shop" class="nav-link" data-nav="shop" data-category="all">Shop</a></li>
+          <li><a href="#shop" class="nav-link" data-nav="men" data-category="men">Men</a></li>
+          <li><a href="#shop" class="nav-link" data-nav="women" data-category="women">Women</a></li>
+          <li><a href="#collections" class="nav-link" data-nav="collections">Collections</a></li>
+          <li><a href="#about" class="nav-link" data-nav="about">About Us</a></li>
+          <li><a href="#contact" class="nav-link" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Utility Actions -->
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="searchToggleBtn" aria-label="Search perfumes" aria-expanded="false" aria-controls="searchDrawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="wishlistNavBtn" aria-label="View saved wishlist items">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="badge-count is-gold" id="wishlistBadge" data-count="0">0</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="cartOpenBtn" aria-label="Open shopping cart" aria-controls="cartDrawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="badge-count" id="cartBadge" data-count="0">0</span>
+        </button>
+
+        <button type="button" class="icon-btn hamburger-btn" id="mobileMenuBtn" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Expandable Header Search Bar -->
+  <div class="search-drawer" id="searchDrawer" role="search" aria-label="Search fragrance catalog">
+    <div class="container search-box-wrap">
+      <div class="search-input-group">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="search" id="globalSearchInput" class="search-input" placeholder="Search Midnight Oud, Rose, Amber, Musk..." autocomplete="off">
+        <button type="button" class="icon-btn" id="searchCloseBtn" aria-label="Close search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="search-suggestions">
+        <span class="search-suggestions-label">Popular Notes:</span>
+        <button type="button" class="chip-btn" data-search-chip="Oud">Midnight Oud</button>
+        <button type="button" class="chip-btn" data-search-chip="Rose">Rose Elegance</button>
+        <button type="button" class="chip-btn" data-search-chip="Amber">Amber Dreams</button>
+        <button type="button" class="chip-btn" data-search-chip="Musk">Royal Musk</button>
+        <button type="button" class="chip-btn" data-search-chip="Ocean">Ocean Breeze</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="hero" id="home" aria-label="Hero showcase">
+      <div class="hero-bg">
+        <img src="assets/images/hero-perfume.jpg" alt="ÉLORA PERFUMES faceted crystal champagne-gold bottle resting on walnut and ivory travertine">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="hero-eyebrow">Haute Parfumerie &nbsp;•&nbsp; Maison Élora</div>
+          <h1 class="hero-title">DISCOVER YOUR SIGNATURE SCENT</h1>
+          <p class="hero-subtitle">Luxury is not just what you wear. It's what people remember.</p>
+          <p class="hero-tagline">Where Every Scent Tells a Story.</p>
+
+          <div class="hero-actions">
+            <a href="#collections" class="btn btn--gold">EXPLORE COLLECTION</a>
+            <a href="#shop" class="btn btn--outline-light">SHOP NOW</a>
+          </div>
+
+          <div class="hero-highlights" aria-label="Maison standards">
+            <div class="hero-highlight-item">
+              <span class="hero-highlight-value">25% Extrait</span>
+              <span class="hero-highlight-label">Pure Oil Concentration</span>
+            </div>
+            <div class="hero-highlight-item">
+              <span class="hero-highlight-value">12+ Hours</span>
+              <span class="hero-highlight-label">Enduring Sillage</span>
+            </div>
+            <div class="hero-highlight-item">
+              <span class="hero-highlight-value">Grasse Craft</span>
+              <span class="hero-highlight-label">Rare Botanicals</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FEATURED PRODUCTS SECTION -->
+    <section class="section" id="shop" aria-labelledby="featuredHeading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Signature Selection</span>
+          <h2 class="section-title" id="featuredHeading">Curated <em>Fine Fragrances</em></h2>
+          <p class="section-subtitle">Each ÉLORA creation is cold-macerated in small batches to reveal luminous top notes, a velvety heart, and an unforgettable dry-down.</p>
+        </header>
+
+        <!-- Interactive Category Filters, Search & Sort -->
+        <div class="catalog-toolbar reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Filter perfumes by category">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All Scents</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="men">Men</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="women">Women</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="unisex">Unisex</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="luxury">Luxury Collections</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="wishlist">Wishlist</button>
+          </div>
+
+          <div class="catalog-controls">
+            <label class="inline-search" aria-label="Filter visible perfumes">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="search" id="catalogSearchInput" placeholder="Search fragrances...">
+            </label>
+
+            <label for="catalogSortSelect" class="sr-only">Sort fragrances</label>
+            <select id="catalogSortSelect" class="sort-select">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating-desc">Highest Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Dynamic Product Grid -->
+        <div class="products-grid" id="productsGrid" aria-live="polite">
+          <!-- Populated dynamically via js/render.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SHOP BY CATEGORY SECTION -->
+    <section class="section section--cream" id="collections" aria-labelledby="categoriesHeading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Shop By Category</span>
+          <h2 class="section-title" id="categoriesHeading">Explore Our <em>Olfactory Worlds</em></h2>
+          <p class="section-subtitle">From smoky agarwood reserves to sunlit coastal citrus and radiant floral extraits, find the expression tailored to your aura.</p>
+        </header>
+
+        <div class="categories-grid">
+          <article class="category-card reveal">
+            <img src="assets/images/cat-men.jpg" alt="Men's Perfumes — smoked glass bottle with dark wood and champagne-gold cap" loading="lazy">
+            <div class="category-overlay" aria-hidden="true"></div>
+            <div class="category-content">
+              <span class="category-count">Bold Woods &amp; Spices</span>
+              <h3 class="category-title">Men's Perfumes</h3>
+              <button type="button" class="btn btn--outline-light btn--sm" data-explore-category="men">Explore</button>
+            </div>
+          </article>
+
+          <article class="category-card reveal reveal-delay-1">
+            <img src="assets/images/cat-women.jpg" alt="Women's Perfumes — faceted crystal bottle with ivory silk ribbon" loading="lazy">
+            <div class="category-overlay" aria-hidden="true"></div>
+            <div class="category-content">
+              <span class="category-count">Radiant Florals &amp; Silk</span>
+              <h3 class="category-title">Women's Perfumes</h3>
+              <button type="button" class="btn btn--outline-light btn--sm" data-explore-category="women">Explore</button>
+            </div>
+          </article>
+
+          <article class="category-card reveal reveal-delay-2">
+            <img src="assets/images/cat-unisex.jpg" alt="Unisex Perfumes — minimalist frosted crystal flacon on limestone" loading="lazy">
+            <div class="category-overlay" aria-hidden="true"></div>
+            <div class="category-content">
+              <span class="category-count">Botanical &amp; Coastal</span>
+              <h3 class="category-title">Unisex Perfumes</h3>
+              <button type="button" class="btn btn--outline-light btn--sm" data-explore-category="unisex">Explore</button>
+            </div>
+          </article>
+
+          <article class="category-card reveal reveal-delay-3">
+            <img src="assets/images/cat-luxury.jpg" alt="Luxury Collections — private reserve crystal bottle in golden light" loading="lazy">
+            <div class="category-overlay" aria-hidden="true"></div>
+            <div class="category-content">
+              <span class="category-count">Privé Extrait Reserve</span>
+              <h3 class="category-title">Luxury Collections</h3>
+              <button type="button" class="btn btn--outline-light btn--sm" data-explore-category="luxury">Explore</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SPECIAL OFFER SECTION -->
+    <section class="section" aria-labelledby="offerHeading">
+      <div class="container">
+        <div class="offer-banner reveal">
+          <div class="offer-banner-bg">
+            <img src="assets/images/offer-banner.jpg" alt="ÉLORA PERFUMES golden silk luxury special offer showcase" loading="lazy">
+          </div>
+          <div class="offer-banner-scrim" aria-hidden="true"></div>
+
+          <div class="offer-content">
+            <span class="eyebrow eyebrow--left eyebrow--light">Exclusive Welcome Privilege</span>
+            <h2 class="offer-title" id="offerHeading">YOUR FIRST SCENT, YOUR FIRST LOVE</h2>
+            <p class="offer-desc">Get 15% OFF on your first purchase.</p>
+
+            <button type="button" class="offer-code-pill" id="copyPromoBtn" title="Apply ELORA15 to bag">
+              <span>CODE: <strong>ELORA15</strong></span>
+              <span>• Click to Apply</span>
+            </button>
+
+            <div class="offer-actions">
+              <a href="#shop" class="btn btn--gold">Shop Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. WHY CHOOSE US SECTION -->
+    <section class="section section--beige" aria-labelledby="whyHeading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">The Maison Standard</span>
+          <h2 class="section-title" id="whyHeading">Why Choose <em>ÉLORA</em></h2>
+          <p class="section-subtitle">Every flacon honours classical French perfumery while embracing modern artistry, longevity, and attentive craftsmanship.</p>
+        </header>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Premium Quality</h3>
+            <p class="feature-desc">Formulated with rare botanical absolutes, aged oud resins, and cold-pressed citrus harvested at peak bloom.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <polyline points="12 7 12 12 15.5 14"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-title">Long-Lasting Fragrance</h3>
+            <p class="feature-desc">Generous 25% extrait concentration designed to linger gracefully on skin and silk for over twelve hours.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 12 20 22 4 22 4 12"></polyline>
+                <rect x="2" y="7" width="20" height="5"></rect>
+                <line x1="12" y1="22" x2="12" y2="7"></line>
+                <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+                <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Elegant Packaging</h3>
+            <p class="feature-desc">Sculpted crystal flacons topped with brushed champagne-gold caps, presented in velvet-lined heirloom coffrets.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-3">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-title">Secure Shopping</h3>
+            <p class="feature-desc">Complimentary insured courier delivery, sealed authenticity cards, and effortless 14-day boutique support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ABOUT US SECTION -->
+    <section class="section" id="about" aria-labelledby="aboutHeading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="about-img-frame">
+              <img src="assets/images/about-atelier.jpg" alt="ÉLORA PERFUMES atelier crystal flacon on travertine marble and draped ivory silk" loading="lazy">
+            </div>
+            <div class="about-floating-card">
+              <strong>100% Artisanal</strong>
+              <span>Small-batch maceration &amp; hand-finished crystal flacons</span>
+            </div>
+          </div>
+
+          <div class="about-content reveal reveal-delay-1">
+            <span class="eyebrow eyebrow--left">Our Heritage &amp; Philosophy</span>
+            <h2 class="section-title" id="aboutHeading">The Art of <em>Unforgettable</em> Presence</h2>
+
+            <p class="about-story">
+              Born from a devotion to timeless perfumery, <strong>ÉLORA PERFUMES</strong> crafts sensory signatures that celebrate quiet individuality, poised elegance, and unmistakable confidence. We believe a fragrance should never mask who you are—it should illuminate your presence the moment you enter a room and linger softly long after you leave.
+            </p>
+            <p class="about-story">
+              Working alongside master noses and botanical cultivators, our atelier blends velvet rose petals, smoked Assam agarwood, warm Madagascar amber, and sunlit Mediterranean citrus into balanced compositions where every note unfolds like a cherished memory.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <strong>Pure Botanicals</strong>
+                <span>Ethically harvested petals, woods &amp; resins</span>
+              </div>
+              <div class="pillar-item">
+                <strong>Cruelty-Free Craft</strong>
+                <span>Clean, IFRA-certified luxury formulations</span>
+              </div>
+            </div>
+
+            <a href="#shop" class="btn btn--primary">Discover Our Signatures</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CUSTOMER REVIEWS SECTION -->
+    <section class="section section--cream" aria-labelledby="reviewsHeading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Client Chronicles</span>
+          <h2 class="section-title" id="reviewsHeading">Stories Worn <em>Around the World</em></h2>
+          <p class="section-subtitle">Reflections from patrons who have made ÉLORA part of their daily ritual and milestone evenings.</p>
+        </header>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="review-quote">“Midnight Oud is pure liquid confidence. One mist before an evening gala lasted until morning, and three people asked me what I was wearing.”</p>
+            </div>
+            <div class="review-author">
+              <div>
+                <div class="review-name">Aarav Malhotra</div>
+                <div class="review-meta">Mumbai • Verified Collector</div>
+              </div>
+              <span class="review-scent-tag">Midnight Oud</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal reveal-delay-1">
+            <div>
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="review-quote">“Rose Elegance feels like champagne silk on skin—romantic without ever being cloying. Even the glass flacon and presentation box feel heirloom-worthy.”</p>
+            </div>
+            <div class="review-author">
+              <div>
+                <div class="review-name">Ananya Deshmukh</div>
+                <div class="review-meta">New Delhi • Verified Collector</div>
+              </div>
+              <span class="review-scent-tag">Rose Elegance</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal reveal-delay-2">
+            <div>
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="review-quote">“Golden Aura has become my signature from boardroom mornings to candlelit dinners. Warm vanilla orchid and luminous amber blend seamlessly.”</p>
+            </div>
+            <div class="review-author">
+              <div>
+                <div class="review-name">Meera Kapoor</div>
+                <div class="review-meta">Bengaluru • Verified Collector</div>
+              </div>
+              <span class="review-scent-tag">Golden Aura</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. NEWSLETTER SECTION -->
+    <section class="section" aria-labelledby="newsletterHeading">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <div class="newsletter-inner">
+            <span class="eyebrow eyebrow--light">Le Cercle Élora</span>
+            <h2 class="newsletter-title" id="newsletterHeading">GET THE LATEST SCENTS &amp; EXCLUSIVE OFFERS</h2>
+            <p class="newsletter-desc">Receive private invitations to seasonal limited editions, perfumery stories, and early access privileges.</p>
+
+            <form class="newsletter-form" id="newsletterForm" novalidate>
+              <label for="newsletterEmail" class="sr-only">Email address</label>
+              <input type="email" id="newsletterEmail" class="newsletter-input" placeholder="Enter your email address" required>
+              <button type="submit" class="btn btn--gold">Subscribe</button>
+            </form>
+            <p class="newsletter-status" id="newsletterStatus" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo" aria-label="ÉLORA PERFUMES">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.2"/>
+              <path d="M20 7L24.5 14.5H15.5L20 7Z" stroke="currentColor" stroke-width="1.2"/>
+              <rect x="13" y="15" width="14" height="17" rx="3" stroke="currentColor" stroke-width="1.2"/>
+              <path d="M16.5 23.5H23.5" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">ÉLORA</span>
+              <span class="brand-sub">Perfumes</span>
+            </span>
+          </a>
+          <p class="footer-tagline">“Where Every Scent Tells a Story.”</p>
+          <p class="footer-about">Haute parfumerie composed with rare botanical essences, packaged in sculpted crystal and champagne gold.</p>
+          <div class="social-links" aria-label="Social media">
+            <a href="#contact" class="social-link" aria-label="Instagram" data-social="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="Facebook" data-social="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="Pinterest" data-social="Pinterest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M8 20l2.5-7.5"></path>
+                <path d="M10.5 12.5c-.6-1.5.2-3.5 2-4 1.8-.5 3.5.7 3.5 2.5 0 2-1.4 3.5-3 3.5-.9 0-1.6-.5-1.8-1.2"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="YouTube" data-social="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop" data-footer-category="all">Shop All Scents</a></li>
+            <li><a href="#shop" data-footer-category="men">Men's Perfumes</a></li>
+            <li><a href="#shop" data-footer-category="women">Women's Perfumes</a></li>
+            <li><a href="#collections">Luxury Collections</a></li>
+            <li><a href="#about">About ÉLORA</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Support -->
+        <div>
+          <h3 class="footer-heading">Customer Support</h3>
+          <ul class="footer-links">
+            <li><button type="button" data-support-topic="Shipping & White-Glove Delivery">Shipping &amp; Delivery</button></li>
+            <li><button type="button" data-support-topic="Returns & Exchanges Policy">Returns &amp; Exchanges</button></li>
+            <li><button type="button" data-support-topic="Fragrance Care & Storage">Fragrance Care Guide</button></li>
+            <li><button type="button" data-support-topic="Bespoke Gifting & Coffrets">Bespoke Gifting</button></li>
+            <li><button type="button" id="openWishlistFromFooter">Saved Wishlist</button></li>
+          </ul>
+        </div>
+
+        <!-- Contact Information -->
+        <div>
+          <h3 class="footer-heading">Boutique &amp; Concierge</h3>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <strong>Flagship Salon</strong>
+              <span>42 Heritage Arcade, Kala Ghoda, Mumbai 400001</span>
+            </div>
+            <div class="footer-contact-item">
+              <strong>Email Concierge</strong>
+              <a href="mailto:concierge@eloraperfumes.com">concierge@eloraperfumes.com</a>
+            </div>
+            <div class="footer-contact-item">
+              <strong>Telephone</strong>
+              <a href="tel:+912248901920">+91 22 4890 1920</a>
+            </div>
+            <div class="footer-contact-item">
+              <strong>Atelier Hours</strong>
+              <span>Mon – Sun, 10:30 AM – 8:30 PM IST</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ÉLORA PERFUMES. All Rights Reserved.</p>
+        <p>Crafted as an interactive luxury e-commerce showcase &nbsp;•&nbsp; Prices in INR (₹)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Overlay Backdrop -->
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="drawer drawer--left" id="mobileNavDrawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-title">ÉLORA Menu</span>
+      <button type="button" class="icon-btn" id="mobileMenuCloseBtn" aria-label="Close mobile menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link" data-mobile-nav="home">Home</a></li>
+        <li><a href="#shop" class="mobile-nav-link" data-mobile-nav="shop" data-category="all">Shop All</a></li>
+        <li><a href="#shop" class="mobile-nav-link" data-mobile-nav="men" data-category="men">Men</a></li>
+        <li><a href="#shop" class="mobile-nav-link" data-mobile-nav="women" data-category="women">Women</a></li>
+        <li><a href="#collections" class="mobile-nav-link" data-mobile-nav="collections">Collections</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-mobile-nav="about">About Us</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-mobile-nav="contact">Contact</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- Slide-Over Shopping Cart Drawer -->
+  <aside class="drawer drawer--right" id="cartDrawer" aria-label="Shopping Bag" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Your Shopping Bag</h2>
+      <button type="button" class="icon-btn" id="cartCloseBtn" aria-label="Close shopping cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer">
+      <!-- Populated dynamically via js/render.js -->
+    </div>
+
+    <div class="drawer-footer" id="cartFooter">
+      <div class="promo-row">
+        <label for="promoCodeInput" class="sr-only">Promo code</label>
+        <input type="text" id="promoCodeInput" class="promo-input" placeholder="Promo code (e.g. ELORA15)">
+        <button type="button" class="btn btn--outline btn--sm" id="applyPromoBtn">Apply</button>
+      </div>
+      <p class="promo-feedback" id="promoFeedback" aria-live="polite"></p>
+
+      <div class="summary-lines">
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">₹0</span>
+        </div>
+        <div class="summary-line" id="cartDiscountRow" hidden>
+          <span>Welcome Offer (15% Off)</span>
+          <span id="cartDiscount">-₹0</span>
+        </div>
+        <div class="summary-line">
+          <span>Insured Courier Delivery</span>
+          <span>Complimentary</span>
+        </div>
+        <div class="summary-line summary-line--total">
+          <span>Estimated Total</span>
+          <span id="cartTotal">₹0</span>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn--primary btn--full" id="checkoutPreviewBtn">Preview Checkout</button>
+      <p class="demo-note">Showcase Storefront: Sample catalog only — no live payment or order submission is processed.</p>
+    </div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" aria-hidden="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="qvCloseBtn" aria-label="Close fragrance details">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div id="quickViewBody"></div>
+    </div>
+  </div>
+
+  <!-- Info / Checkout Preview Modal -->
+  <div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle" aria-hidden="true">
+    <div class="modal-card modal-card--narrow">
+      <button type="button" class="modal-close" id="infoCloseBtn" aria-label="Close dialog">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <span class="eyebrow eyebrow--left" id="infoModalEyebrow">Maison Notice</span>
+      <h2 class="section-title" id="infoModalTitle" style="font-size: 2rem;">Checkout Preview</h2>
+      <div id="infoModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Modular JavaScript (classic defer order works on both HTTP and local file preview) -->
+  <script src="js/data.js" defer></script>
+  <script src="js/state.js" defer></script>
+  <script src="js/render.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
